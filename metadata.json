@@ -1,0 +1,6 @@
+{
+  "name": "DineEasy",
+  "description": "Authentic dining, food ordering and restaurant table booking application with interactive delivery tracking, payments, and customizable profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
